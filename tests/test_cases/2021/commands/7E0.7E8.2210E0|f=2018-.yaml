@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.2210E0|f=2018-
+test_cases:
+- expected_values:
+    A7_ODO_3: 60879
+  response: 7E8076210E00000EDCF
+- expected_values:
+    A7_ODO_3: 60880
+  response: 7E8076210E00000EDD0
+- expected_values:
+    A7_ODO_3: 60881
+  response: 7E8076210E00000EDD1
+- expected_values:
+    A7_ODO_3: 60882
+  response: 7E8076210E00000EDD2
+- expected_values:
+    A7_ODO_3: 60885
+  response: 7E8076210E00000EDD5

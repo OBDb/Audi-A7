@@ -1,0 +1,8 @@
+command_id: 710.77A.222A18|fc=1,f=2019-
+test_cases:
+- expected_values:
+    A7_ENTIRE_ENERGY: 2656.8
+  response: 77A06622A180067C8
+- expected_values:
+    A7_ENTIRE_ENERGY: 2657.5
+  response: 77A06622A180067CF

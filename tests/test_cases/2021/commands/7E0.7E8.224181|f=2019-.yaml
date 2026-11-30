@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.224181|f=2019-
+test_cases:
+- expected_values:
+    A7_EXH_PHASE_DEV_AFTER_REPAIR: 0
+  response: '7E8056241810000'

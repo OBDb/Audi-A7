@@ -1,0 +1,11 @@
+command_id: 70F.779.2213ED|fc=1,f=2019-
+test_cases:
+- expected_values:
+    A7_CLU_TQ: 9216
+  response: 779066213ED2400F0
+- expected_values:
+    A7_CLU_TQ: 9328
+  response: 779066213ED2470F0
+- expected_values:
+    A7_CLU_TQ: 18432
+  response: 779066213ED4800F0

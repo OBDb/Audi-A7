@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221223|f=2019-
+test_cases:
+- expected_values:
+    A7_TQ_LOSS_ADPT_AC_COMP: 1
+  response: 7E805621223000A
+- expected_values:
+    A7_TQ_LOSS_ADPT_AC_COMP: -4.1
+  response: 7E805621223FFD7

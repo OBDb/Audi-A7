@@ -1,0 +1,29 @@
+command_id: 7E1.7E9.22106A|f=2019-
+test_cases:
+- expected_values:
+    A7_RESERVE_TQ: 0
+  response: 7E90562106A0000
+- expected_values:
+    A7_RESERVE_TQ: 70
+  response: 7E90562106A0046
+- expected_values:
+    A7_RESERVE_TQ: 595
+  response: 7E90562106A0253
+- expected_values:
+    A7_RESERVE_TQ: 688
+  response: 7E90562106A02B0
+- expected_values:
+    A7_RESERVE_TQ: 875
+  response: 7E90562106A036B
+- expected_values:
+    A7_RESERVE_TQ: 936
+  response: 7E90562106A03A8
+- expected_values:
+    A7_RESERVE_TQ: 1023
+  response: 7E90562106A03FF
+- expected_values:
+    A7_RESERVE_TQ: 1034
+  response: 7E90562106A040A
+- expected_values:
+    A7_RESERVE_TQ: 1045
+  response: 7E90562106A0415

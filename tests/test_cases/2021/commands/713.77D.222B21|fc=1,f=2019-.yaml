@@ -1,0 +1,37 @@
+command_id: 713.77D.222B21|fc=1,f=2019-
+test_cases:
+- expected_values:
+    A7_BREAK_P: 0.00012
+  response: |-
+    77D1009622B210ADA0A
+    77D21E00AE800000000
+- expected_values:
+    A7_BREAK_P: 0.00012
+  response: |-
+    77D1009622B210ADA0A
+    77D21E80AE000000000
+- expected_values:
+    A7_BREAK_P: 11.96464
+  response: |-
+    77D1009622B210DE80D
+    77D21EC0E0B00000000
+- expected_values:
+    A7_BREAK_P: 14.87163
+  response: |-
+    77D1009622B210EA60E
+    77D21BA0F3D00000000
+- expected_values:
+    A7_BREAK_P: 15.39182
+  response: |-
+    77D1009622B210EC80E
+    77D21DD0EE300000000
+- expected_values:
+    A7_BREAK_P: 28.12134
+  response: |-
+    77D1009622B21120812
+    77D211C126000000000
+- expected_values:
+    A7_BREAK_P: 35.17459
+  response: |-
+    77D1009622B2113D513
+    77D21E0146200000000

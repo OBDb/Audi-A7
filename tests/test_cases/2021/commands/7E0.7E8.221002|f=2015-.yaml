@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.221002|f=2015-
+test_cases:
+- expected_values:
+    A7_AC_COMP_T: 9.5
+  response: 7E805621002005F
+- expected_values:
+    A7_AC_COMP_T: 9.8
+  response: '7E8056210020062'
+- expected_values:
+    A7_AC_COMP_T: 10.5
+  response: '7E8056210020069'
+- expected_values:
+    A7_AC_COMP_T: 12
+  response: '7E8056210020078'
+- expected_values:
+    A7_AC_COMP_T: 12.2
+  response: 7E805621002007A
+- expected_values:
+    A7_AC_COMP_T: 12.8
+  response: '7E8056210020080'
+- expected_values:
+    A7_AC_COMP_T: 13
+  response: '7E8056210020082'
+- expected_values:
+    A7_AC_COMP_T: 13.4
+  response: '7E8056210020086'

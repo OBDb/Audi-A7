@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.221509|f=2019-
+test_cases:
+- expected_values:
+    A7_BAROMETRIC_P: 104.128
+  response: 7E80562150965B0
+- expected_values:
+    A7_BAROMETRIC_P: 104.168
+  response: 7E80562150965BA
+- expected_values:
+    A7_BAROMETRIC_P: 104.208
+  response: 7E80562150965C4
+- expected_values:
+    A7_BAROMETRIC_P: 104.228
+  response: 7E80562150965C9
+- expected_values:
+    A7_BAROMETRIC_P: 104.248
+  response: 7E80562150965CE

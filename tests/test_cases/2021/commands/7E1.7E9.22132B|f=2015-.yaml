@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.22132B|f=2015-
+test_cases:
+- expected_values:
+    A7_MQB_DL382_P_SENSOR_2_T: 25
+  response: 7E90562132B0019
+- expected_values:
+    A7_MQB_DL382_P_SENSOR_2_T: 55
+  response: 7E90562132B0037

@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2211DC|f=2019-
+test_cases:
+- expected_values:
+    A7_MAP_RAW: 235.9375
+  response: 7E8056211DC0BCC
+- expected_values:
+    A7_MAP_RAW: 243.75
+  response: 7E8056211DC0C30
+- expected_values:
+    A7_MAP_RAW: 457.42188
+  response: 7E8056211DC16DF
+- expected_values:
+    A7_MAP_RAW: 1045.78125
+  response: 7E8056211DC344A

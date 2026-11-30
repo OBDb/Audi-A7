@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221064|f=2019-,din=03
+test_cases:
+- expected_values:
+    A7_ECT_ENG_OUTLET_CALC: 24.5
+  response: 7E8056210640BA0
+- expected_values:
+    A7_ECT_ENG_OUTLET_CALC: 33.7
+  response: 7E8056210640BFC
+- expected_values:
+    A7_ECT_ENG_OUTLET_CALC: 59.8
+  response: 7E8056210640D01

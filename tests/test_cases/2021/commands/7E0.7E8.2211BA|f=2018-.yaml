@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2211BA|f=2018-
+test_cases:
+- expected_values:
+    A7_OIL_LEVEL: 5.8788
+  response: 7E8056211BA3969
+- expected_values:
+    A7_OIL_LEVEL: 6.128
+  response: 7E8056211BA3BD8
+- expected_values:
+    A7_OIL_LEVEL: 6.9716
+  response: 7E8056211BA4415
+- expected_values:
+    A7_OIL_LEVEL: 7.5068
+  response: 7E8056211BA494F

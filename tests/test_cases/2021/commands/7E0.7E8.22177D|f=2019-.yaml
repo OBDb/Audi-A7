@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22177D|f=2019-
+test_cases:
+- expected_values:
+    A7_OIL_P_ACT_7E0: 203.9
+  response: 7E80562177D07F7
+- expected_values:
+    A7_OIL_P_ACT_7E0: 257.1
+  response: 7E80562177D0A0B
+- expected_values:
+    A7_OIL_P_ACT_7E0: 300.3
+  response: 7E80562177D0BBB

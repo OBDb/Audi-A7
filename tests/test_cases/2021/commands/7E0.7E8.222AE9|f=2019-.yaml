@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.222AE9|f=2019-
+test_cases:
+- expected_values:
+    A7_EGT_AFTER_CAT_MODEL_1: 375.44977
+  response: 7E805622AE96C19
+- expected_values:
+    A7_EGT_AFTER_CAT_MODEL_1: 416.34908
+  response: 7E805622AE972EA
+- expected_values:
+    A7_EGT_AFTER_CAT_MODEL_1: 459.05312
+  response: 7E805622AE97A08
+- expected_values:
+    A7_EGT_AFTER_CAT_MODEL_1: 628.76768
+  response: 7E805622AE99651

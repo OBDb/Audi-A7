@@ -1,0 +1,11 @@
+command_id: 7E1.7E9.22210E|f=2019-
+test_cases:
+- expected_values:
+    A7_DRIVING_POS: 0
+  response: 7E90462210E00
+- expected_values:
+    A7_DRIVING_POS: 1
+  response: 7E90462210E01
+- expected_values:
+    A7_DRIVING_POS: 3
+  response: 7E90462210E03

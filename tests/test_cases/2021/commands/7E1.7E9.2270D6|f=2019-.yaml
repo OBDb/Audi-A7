@@ -1,0 +1,32 @@
+command_id: 7E1.7E9.2270D6|f=2019-
+test_cases:
+- expected_values:
+    A7_AUX_HYDRAULIC_PMP_RPM: 64
+  response: 7E9056270D60261
+- expected_values:
+    A7_AUX_HYDRAULIC_PMP_RPM: 64
+  response: 7E9056270D60263
+- expected_values:
+    A7_AUX_HYDRAULIC_PMP_RPM: 64
+  response: 7E9056270D60266
+- expected_values:
+    A7_AUX_HYDRAULIC_PMP_RPM: 64
+  response: 7E9056270D60268
+- expected_values:
+    A7_AUX_HYDRAULIC_PMP_RPM: 64
+  response: 7E9056270D6026B
+- expected_values:
+    A7_AUX_HYDRAULIC_PMP_RPM: 256
+  response: 7E9056270D6081C
+- expected_values:
+    A7_AUX_HYDRAULIC_PMP_RPM: 320
+  response: 7E9056270D60A80
+- expected_values:
+    A7_AUX_HYDRAULIC_PMP_RPM: 352
+  response: 7E9056270D60BB2
+- expected_values:
+    A7_AUX_HYDRAULIC_PMP_RPM: 352
+  response: 7E9056270D60BB8
+- expected_values:
+    A7_AUX_HYDRAULIC_PMP_RPM: 416
+  response: 7E9056270D60DAF

@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.2215D4|f=2019-
+test_cases:
+- expected_values:
+    A7_LAMBDA_OUTPUT: 0.95096
+  response: 7E8056215D479B9
+- expected_values:
+    A7_LAMBDA_OUTPUT: 0.96942
+  response: 7E8056215D47C16
+- expected_values:
+    A7_LAMBDA_OUTPUT: 0.99014
+  response: 7E8056215D47EBD
+- expected_values:
+    A7_LAMBDA_OUTPUT: 0.99289
+  response: 7E8056215D47F17
+- expected_values:
+    A7_LAMBDA_OUTPUT: 1
+  response: 7E8056215D48000
+- expected_values:
+    A7_LAMBDA_OUTPUT: 1.00235
+  response: 7E8056215D4804D
+- expected_values:
+    A7_LAMBDA_OUTPUT: 1.03876
+  response: 7E8056215D484F6
+- expected_values:
+    A7_LAMBDA_OUTPUT: 1.04254
+  response: 7E8056215D48572
+- expected_values:
+    A7_LAMBDA_OUTPUT: 1.04773
+  response: 7E8056215D4861C
+- expected_values:
+    A7_LAMBDA_OUTPUT: 1.0578
+  response: 7E8056215D48766

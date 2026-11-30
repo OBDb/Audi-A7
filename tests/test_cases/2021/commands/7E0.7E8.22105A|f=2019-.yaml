@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22105A|f=2019-
+test_cases:
+- expected_values:
+    A7_BAT_V: 12.4
+  response: 7E80562105A026C
+- expected_values:
+    A7_BAT_V: 14.5
+  response: 7E80562105A02D5

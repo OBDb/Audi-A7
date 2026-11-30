@@ -1,0 +1,26 @@
+command_id: 7E1.7E9.22F40D|f=2019-
+test_cases:
+- expected_values:
+    A7_VSS_7E1: 0
+  response: 7E90462F40D00
+- expected_values:
+    A7_VSS_7E1: 5
+  response: 7E90462F40D05
+- expected_values:
+    A7_VSS_7E1: 8
+  response: 7E90462F40D08
+- expected_values:
+    A7_VSS_7E1: 17
+  response: 7E90462F40D11
+- expected_values:
+    A7_VSS_7E1: 40
+  response: 7E90462F40D28
+- expected_values:
+    A7_VSS_7E1: 54
+  response: 7E90462F40D36
+- expected_values:
+    A7_VSS_7E1: 59
+  response: 7E90462F40D3B
+- expected_values:
+    A7_VSS_7E1: 66
+  response: 7E90462F40D42

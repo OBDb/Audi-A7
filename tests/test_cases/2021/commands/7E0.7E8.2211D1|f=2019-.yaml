@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2211D1|f=2019-
+test_cases:
+- expected_values:
+    A7_BRAKE_BOOSTER_RAW_P: 57
+  response: 7E8056211D10039
+- expected_values:
+    A7_BRAKE_BOOSTER_RAW_P: 193
+  response: 7E8056211D100C1

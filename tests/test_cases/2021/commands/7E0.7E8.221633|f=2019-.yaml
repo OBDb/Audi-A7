@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221633|f=2019-
+test_cases:
+- expected_values:
+    A7_LONGITUDINAL_ACCEL: 0.002
+  response: '7E8056216330002'
+- expected_values:
+    A7_LONGITUDINAL_ACCEL: -0.392
+  response: 7E805621633FE78
+- expected_values:
+    A7_LONGITUDINAL_ACCEL: -0.322
+  response: 7E805621633FEBE

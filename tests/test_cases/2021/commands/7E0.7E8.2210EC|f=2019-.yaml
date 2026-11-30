@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2210EC|f=2019-
+test_cases:
+- expected_values:
+    A7_VLV_TIM_DIFF_ACT_SET: 0.15625
+  response: 7E8056210EC000A
+- expected_values:
+    A7_VLV_TIM_DIFF_ACT_SET: -1.0625
+  response: 7E8056210ECFFBC
+- expected_values:
+    A7_VLV_TIM_DIFF_ACT_SET: -0.35938
+  response: 7E8056210ECFFE9

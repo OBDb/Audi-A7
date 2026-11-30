@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.221340|f=2019-
+test_cases:
+- expected_values:
+    A7_TQ_INCREASE_REQ_ESP: -46039
+  response: 7E807621340FFF8F99A
+- expected_values:
+    A7_TQ_INCREASE_REQ_ESP: -39714.8
+  response: 7E807621340FFF9F0A4
+- expected_values:
+    A7_TQ_INCREASE_REQ_ESP: -31621.1
+  response: 7E807621340FFFB2CCD
+- expected_values:
+    A7_TQ_INCREASE_REQ_ESP: -21889
+  response: 7E807621340FFFCA8F6
+- expected_values:
+    A7_TQ_INCREASE_REQ_ESP: -14581.7
+  response: 7E807621340FFFDC667
+- expected_values:
+    A7_TQ_INCREASE_REQ_ESP: -10649.6
+  response: 7E807621340FFFE6000
+- expected_values:
+    A7_TQ_INCREASE_REQ_ESP: -7307.2
+  response: 7E807621340FFFEE290

@@ -1,0 +1,14 @@
+command_id: 70E.778.2242C0|fc=1,f=2019-,din=03
+test_cases:
+- expected_values:
+    A7_RIGHT_REAR_HI_AIR_T: 26
+  response: 778076242C004C003C0
+- expected_values:
+    A7_RIGHT_REAR_HI_AIR_T: 29.1875
+  response: 778076242C004F30358
+- expected_values:
+    A7_RIGHT_REAR_HI_AIR_T: 30.125
+  response: 778076242C00502032A
+- expected_values:
+    A7_RIGHT_REAR_HI_AIR_T: 30.625
+  response: 778076242C0050A031B

@@ -1,0 +1,20 @@
+command_id: 7E1.7E9.22214C
+test_cases:
+- expected_values:
+    A7_MQB_DL382_CLUTCH_1_P: 0
+  response: 7E90462214C0A
+- expected_values:
+    A7_MQB_DL382_CLUTCH_1_P: 3
+  response: 7E90462214C28
+- expected_values:
+    A7_MQB_DL382_CLUTCH_1_P: 3.1
+  response: 7E90462214C29
+- expected_values:
+    A7_MQB_DL382_CLUTCH_1_P: 3.6
+  response: 7E90462214C2E
+- expected_values:
+    A7_MQB_DL382_CLUTCH_1_P: 4.2
+  response: 7E90462214C34
+- expected_values:
+    A7_MQB_DL382_CLUTCH_1_P: 4.3
+  response: 7E90462214C35

@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221212|f=2019-
+test_cases:
+- expected_values:
+    A7_KNOCK_SENS_CYL_2: 0.00858
+  response: 7E80762121200002BF6
+- expected_values:
+    A7_KNOCK_SENS_CYL_2: 0.01114
+  response: '7E80762121200003920'
+- expected_values:
+    A7_KNOCK_SENS_CYL_2: 0.01307
+  response: 7E807621212000042FC
+- expected_values:
+    A7_KNOCK_SENS_CYL_2: 0.04269
+  response: 7E8076212120000DAD4
