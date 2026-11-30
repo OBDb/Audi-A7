@@ -18,3 +18,15 @@ test_cases:
 - expected_values:
     A7_CLR_DIST: 241
   response: 7E80562F43100F1
+- expected_values:
+    A7_CLR_DIST: 247
+  response: 7E80562F43100F7
+- expected_values:
+    A7_CLR_DIST: 248
+  response: 7E80562F43100F8
+- expected_values:
+    A7_CLR_DIST: 249
+  response: 7E80562F43100F9
+- expected_values:
+    A7_CLR_DIST: 250
+  response: 7E80562F43100FA

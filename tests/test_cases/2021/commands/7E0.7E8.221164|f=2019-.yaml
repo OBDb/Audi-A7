@@ -1,32 +1,11 @@
 command_id: 7E0.7E8.221164|f=2019-
 test_cases:
 - expected_values:
-    A7_HVBAT_SOC_DISP: 62.93
-  response: '7E8056211641895'
+    A7_HVBAT_SOC_DISP: 61.85
+  response: '7E8056211641829'
 - expected_values:
-    A7_HVBAT_SOC_DISP: 63.02
-  response: 7E805621164189E
-- expected_values:
-    A7_HVBAT_SOC_DISP: 63.1
-  response: 7E80562116418A6
-- expected_values:
-    A7_HVBAT_SOC_DISP: 63.27
-  response: 7E80562116418B7
-- expected_values:
-    A7_HVBAT_SOC_DISP: 63.35
-  response: 7E80562116418BF
-- expected_values:
-    A7_HVBAT_SOC_DISP: 63.43
-  response: 7E80562116418C7
+    A7_HVBAT_SOC_DISP: 63.93
+  response: 7E80562116418F9
 - expected_values:
     A7_HVBAT_SOC_DISP: 64.19
   response: '7E8056211641913'
-- expected_values:
-    A7_HVBAT_SOC_DISP: 64.94
-  response: 7E805621164195E
-- expected_values:
-    A7_HVBAT_SOC_DISP: 65.02
-  response: '7E8056211641966'
-- expected_values:
-    A7_HVBAT_SOC_DISP: 65.19
-  response: '7E8056211641977'

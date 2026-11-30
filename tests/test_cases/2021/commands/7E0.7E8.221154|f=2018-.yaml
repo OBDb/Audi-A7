@@ -9,3 +9,9 @@ test_cases:
 - expected_values:
     A7_EM_TORQ_2: 64.28125
   response: '7E8056211540809'
+- expected_values:
+    A7_EM_TORQ_2: 64.46875
+  response: 7E805621154080F
+- expected_values:
+    A7_EM_TORQ_2: 64.5
+  response: '7E8056211540810'

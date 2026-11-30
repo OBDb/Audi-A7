@@ -4,5 +4,8 @@ test_cases:
     A7_CLT_ENG_START: 22.5
   response: 7E8056212910B8C
 - expected_values:
+    A7_CLT_ENG_START: 37.5
+  response: 7E8056212910C22
+- expected_values:
     A7_CLT_ENG_START: 81.1
   response: 7E8056212910DD6

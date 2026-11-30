@@ -19,6 +19,12 @@ test_cases:
     A7_TCM_TQ_LOSSES: 129
   response: '7E9056210220081'
 - expected_values:
+    A7_TCM_TQ_LOSSES: 130
+  response: '7E9056210220082'
+- expected_values:
+    A7_TCM_TQ_LOSSES: 131
+  response: '7E9056210220083'
+- expected_values:
     A7_TCM_TQ_LOSSES: 133
   response: '7E9056210220085'
 - expected_values:

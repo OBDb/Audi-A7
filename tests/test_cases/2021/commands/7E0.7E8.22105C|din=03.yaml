@@ -4,8 +4,14 @@ test_cases:
     A7_PQ35_GEN_LOAD: 0
   response: 7E80562105C0000
 - expected_values:
+    A7_PQ35_GEN_LOAD: 0.12
+  response: 7E80562105C000C
+- expected_values:
     A7_PQ35_GEN_LOAD: 0.21
   response: 7E80562105C0015
+- expected_values:
+    A7_PQ35_GEN_LOAD: 1.08
+  response: 7E80562105C006C
 - expected_values:
     A7_PQ35_GEN_LOAD: 1.17
   response: 7E80562105C0075

@@ -7,8 +7,8 @@ test_cases:
     A7_INT_MODEL_AIR_MASS: 24.1
   response: 7E8056211AB00F1
 - expected_values:
-    A7_INT_MODEL_AIR_MASS: 56.5
-  response: 7E8056211AB0235
+    A7_INT_MODEL_AIR_MASS: 54.2
+  response: 7E8056211AB021E
 - expected_values:
     A7_INT_MODEL_AIR_MASS: 190.1
   response: 7E8056211AB076D

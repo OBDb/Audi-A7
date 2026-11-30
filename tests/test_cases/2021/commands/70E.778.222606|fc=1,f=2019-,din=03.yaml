@@ -4,23 +4,8 @@ test_cases:
     A7_CLT_FAN_ACTIVATION_ACT: 17
   response: 7780562260600AA
 - expected_values:
-    A7_CLT_FAN_ACTIVATION_ACT: 18.6
-  response: 7780562260600BA
-- expected_values:
     A7_CLT_FAN_ACTIVATION_ACT: 19.7
   response: 7780562260600C5
 - expected_values:
-    A7_CLT_FAN_ACTIVATION_ACT: 42
-  response: 7780562260601A4
-- expected_values:
     A7_CLT_FAN_ACTIVATION_ACT: 56.6
   response: '778056226060236'
-- expected_values:
-    A7_CLT_FAN_ACTIVATION_ACT: 57.6
-  response: '778056226060240'
-- expected_values:
-    A7_CLT_FAN_ACTIVATION_ACT: 58
-  response: '778056226060244'
-- expected_values:
-    A7_CLT_FAN_ACTIVATION_ACT: 59
-  response: 77805622606024E

@@ -4,26 +4,8 @@ test_cases:
     A7_ACCEL_7E0: 0
   response: 7E8056212B00000
 - expected_values:
-    A7_ACCEL_7E0: 0.04
-  response: 7E8056212B00028
+    A7_ACCEL_7E0: -0.283
+  response: 7E8056212B0FEE5
 - expected_values:
-    A7_ACCEL_7E0: 0.138
-  response: 7E8056212B0008A
-- expected_values:
-    A7_ACCEL_7E0: 0.172
-  response: 7E8056212B000AC
-- expected_values:
-    A7_ACCEL_7E0: 0.176
-  response: 7E8056212B000B0
-- expected_values:
-    A7_ACCEL_7E0: 1.505
-  response: 7E8056212B005E1
-- expected_values:
-    A7_ACCEL_7E0: -1.505
-  response: 7E8056212B0FA1F
-- expected_values:
-    A7_ACCEL_7E0: -1.448
-  response: 7E8056212B0FA58
-- expected_values:
-    A7_ACCEL_7E0: -0.604
-  response: 7E8056212B0FDA4
+    A7_ACCEL_7E0: -0.145
+  response: 7E8056212B0FF6F

@@ -6,3 +6,12 @@ test_cases:
 - expected_values:
     A7_MISFIRES_C3_ECM: 1731
   response: 7E80562115006C3
+- expected_values:
+    A7_MISFIRES_C3_ECM: 1732
+  response: 7E80562115006C4
+- expected_values:
+    A7_MISFIRES_C3_ECM: 1734
+  response: 7E80562115006C6
+- expected_values:
+    A7_MISFIRES_C3_ECM: 1735
+  response: 7E80562115006C7

@@ -15,3 +15,15 @@ test_cases:
 - expected_values:
     A7_ODO_3: 60885
   response: 7E8076210E00000EDD5
+- expected_values:
+    A7_ODO_3: 60891
+  response: 7E8076210E00000EDDB
+- expected_values:
+    A7_ODO_3: 60892
+  response: 7E8076210E00000EDDC
+- expected_values:
+    A7_ODO_3: 60893
+  response: 7E8076210E00000EDDD
+- expected_values:
+    A7_ODO_3: 60894
+  response: 7E8076210E00000EDDE

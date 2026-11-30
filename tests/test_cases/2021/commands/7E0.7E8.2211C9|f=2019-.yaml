@@ -4,5 +4,8 @@ test_cases:
     A7_FUEL_PMP_ADPT: 104.2
   response: 7E8056211C90412
 - expected_values:
+    A7_FUEL_PMP_ADPT: 105.7
+  response: 7E8056211C90421
+- expected_values:
     A7_FUEL_PMP_ADPT: 108
   response: 7E8056211C90438

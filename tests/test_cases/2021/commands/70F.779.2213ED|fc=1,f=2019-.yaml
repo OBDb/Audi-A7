@@ -7,5 +7,8 @@ test_cases:
     A7_CLU_TQ: 9328
   response: 779066213ED2470F0
 - expected_values:
+    A7_CLU_TQ: 11264
+  response: 779066213ED2C00F0
+- expected_values:
     A7_CLU_TQ: 18432
   response: 779066213ED4800F0

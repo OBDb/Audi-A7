@@ -7,8 +7,14 @@ test_cases:
     A7_TQ_TRANSMITTING: 3.3
   response: '7E9056221050021'
 - expected_values:
+    A7_TQ_TRANSMITTING: 6.3
+  response: 7E905622105003F
+- expected_values:
     A7_TQ_TRANSMITTING: 6.7
   response: '7E9056221050043'
+- expected_values:
+    A7_TQ_TRANSMITTING: 11.9
+  response: '7E9056221050077'
 - expected_values:
     A7_TQ_TRANSMITTING: 12.1
   response: '7E9056221050079'

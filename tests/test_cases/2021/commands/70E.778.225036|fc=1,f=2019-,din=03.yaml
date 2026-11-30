@@ -1,10 +1,25 @@
 command_id: 70E.778.225036|fc=1,f=2019-,din=03
 test_cases:
 - expected_values:
-    A7_HUMIDITY_SENS_REL: 60.39
+    A7_HUMIDITY_SENS_REL: 64.35
   response: |-
-    778100C625036008200
-    778217A0236028900AA
+    778100C625036008000
+    77821820237027D00AA
+- expected_values:
+    A7_HUMIDITY_SENS_REL: 69.795
+  response: |-
+    778100C625036008000
+    778218D0247027F00AA
+- expected_values:
+    A7_HUMIDITY_SENS_REL: 70.785
+  response: |-
+    778100C625036008000
+    778218F0249027F00AA
+- expected_values:
+    A7_HUMIDITY_SENS_REL: 71.28
+  response: |-
+    778100C625036008100
+    7782190024E028100AA
 - expected_values:
     A7_HUMIDITY_SENS_REL: 56.925
   response: |-
@@ -15,11 +30,6 @@ test_cases:
   response: |-
     778100C625036008400
     778216E022F029200AA
-- expected_values:
-    A7_HUMIDITY_SENS_REL: 56.43
-  response: |-
-    778100C625036008400
-    77821720235029100AA
 - expected_values:
     A7_HUMIDITY_SENS_REL: 57.915
   response: |-

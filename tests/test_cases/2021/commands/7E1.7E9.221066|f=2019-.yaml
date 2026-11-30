@@ -4,20 +4,8 @@ test_cases:
     A7_STATIC_TQ_LIM: 0
   response: '7E9056210660000'
 - expected_values:
-    A7_STATIC_TQ_LIM: 353
-  response: '7E9056210660161'
-- expected_values:
     A7_STATIC_TQ_LIM: 398
   response: 7E905621066018E
 - expected_values:
-    A7_STATIC_TQ_LIM: 807
-  response: '7E9056210660327'
-- expected_values:
-    A7_STATIC_TQ_LIM: 813
-  response: 7E905621066032D
-- expected_values:
-    A7_STATIC_TQ_LIM: 828
-  response: 7E905621066033C
-- expected_values:
-    A7_STATIC_TQ_LIM: 896
-  response: '7E9056210660380'
+    A7_STATIC_TQ_LIM: 1033
+  response: '7E9056210660409'

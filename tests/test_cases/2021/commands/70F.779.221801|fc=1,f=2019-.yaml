@@ -4,6 +4,9 @@ test_cases:
     A7_SENS_SPD: 0
   response: '7790762180100000000'
 - expected_values:
+    A7_SENS_SPD: 11
+  response: '7790762180100000016'
+- expected_values:
     A7_SENS_SPD: 15
   response: 779076218010000001E
 - expected_values:
@@ -12,3 +15,9 @@ test_cases:
 - expected_values:
     A7_SENS_SPD: 197
   response: 779076218010000018A
+- expected_values:
+    A7_SENS_SPD: 763
+  response: 77907621801000005F6
+- expected_values:
+    A7_SENS_SPD: 2064.5
+  response: '7790762180100001021'

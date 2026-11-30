@@ -4,26 +4,8 @@ test_cases:
     A7_TIRE_RR_SPD_V3: 0
   response: '7E9056210030000'
 - expected_values:
-    A7_TIRE_RR_SPD_V3: 2.9
-  response: 7E905621003001D
-- expected_values:
-    A7_TIRE_RR_SPD_V3: 9.6
-  response: '7E9056210030060'
-- expected_values:
-    A7_TIRE_RR_SPD_V3: 12.8
-  response: '7E9056210030080'
-- expected_values:
-    A7_TIRE_RR_SPD_V3: 30.8
-  response: '7E9056210030134'
-- expected_values:
     A7_TIRE_RR_SPD_V3: 42.9
   response: 7E90562100301AD
 - expected_values:
-    A7_TIRE_RR_SPD_V3: 53.6
-  response: '7E9056210030218'
-- expected_values:
-    A7_TIRE_RR_SPD_V3: 59.6
-  response: '7E9056210030254'
-- expected_values:
-    A7_TIRE_RR_SPD_V3: 65
-  response: 7E905621003028A
+    A7_TIRE_RR_SPD_V3: 53.3
+  response: '7E9056210030215'

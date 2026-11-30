@@ -4,8 +4,8 @@ test_cases:
     A7_IAT_RAW: 25.2
   response: 7E8056215C00BA7
 - expected_values:
-    A7_IAT_RAW: 27
-  response: 7E8056215C00BB9
+    A7_IAT_RAW: 31.6
+  response: 7E8056215C00BE7
 - expected_values:
     A7_IAT_RAW: 35.7
   response: 7E8056215C00C10

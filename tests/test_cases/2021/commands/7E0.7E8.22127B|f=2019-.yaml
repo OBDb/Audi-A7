@@ -4,21 +4,6 @@ test_cases:
     A7_VARIABLE_VLV_TIM_INT_1: 6.59179
   response: 7E80562127B0870
 - expected_values:
-    A7_VARIABLE_VLV_TIM_INT_1: 6.64062
-  response: 7E80562127B0880
-- expected_values:
-    A7_VARIABLE_VLV_TIM_INT_1: 6.7871
-  response: 7E80562127B08B0
-- expected_values:
-    A7_VARIABLE_VLV_TIM_INT_1: 6.83593
-  response: 7E80562127B08C0
-- expected_values:
-    A7_VARIABLE_VLV_TIM_INT_1: 6.93359
-  response: 7E80562127B08E0
-- expected_values:
-    A7_VARIABLE_VLV_TIM_INT_1: 40.53036
-  response: 7E80562127B33E1
-- expected_values:
     A7_VARIABLE_VLV_TIM_INT_1: 41.40011
   response: 7E80562127B34FE
 - expected_values:

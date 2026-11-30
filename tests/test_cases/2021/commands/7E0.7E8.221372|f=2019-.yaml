@@ -4,26 +4,8 @@ test_cases:
     A7_CAM_ADJ_EXH_BANK_2_SPEC: 1.616
   response: 7E80562137200CA
 - expected_values:
-    A7_CAM_ADJ_EXH_BANK_2_SPEC: 5.544
-  response: 7E80562137202B5
-- expected_values:
-    A7_CAM_ADJ_EXH_BANK_2_SPEC: 5.704
-  response: 7E80562137202C9
-- expected_values:
-    A7_CAM_ADJ_EXH_BANK_2_SPEC: -13.368
-  response: 7E805621372F979
-- expected_values:
-    A7_CAM_ADJ_EXH_BANK_2_SPEC: -13.352
-  response: 7E805621372F97B
-- expected_values:
-    A7_CAM_ADJ_EXH_BANK_2_SPEC: -11.432
-  response: 7E805621372FA6B
-- expected_values:
-    A7_CAM_ADJ_EXH_BANK_2_SPEC: -6.704
-  response: 7E805621372FCBA
-- expected_values:
-    A7_CAM_ADJ_EXH_BANK_2_SPEC: -2.272
-  response: 7E805621372FEE4
+    A7_CAM_ADJ_EXH_BANK_2_SPEC: 6.072
+  response: 7E80562137202F7
 - expected_values:
     A7_CAM_ADJ_EXH_BANK_2_SPEC: -1.568
   response: 7E805621372FF3C

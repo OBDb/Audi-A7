@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.2211E0|f=2019-
 test_cases:
 - expected_values:
-    A7_CMD_CRANK_TQ: 16.3
-  response: 7E8056211E000A3
+    A7_CMD_CRANK_TQ: 15.7
+  response: 7E8056211E0009D
 - expected_values:
     A7_CMD_CRANK_TQ: 74.5
   response: 7E8056211E002E9

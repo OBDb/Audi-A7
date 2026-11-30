@@ -19,5 +19,11 @@ test_cases:
     A7_PQ35_ACCEL_PED_1: -8.4
   response: 7E805621221FFD6
 - expected_values:
+    A7_PQ35_ACCEL_PED_1: -7.8
+  response: 7E805621221FFD9
+- expected_values:
+    A7_PQ35_ACCEL_PED_1: -5.6
+  response: 7E805621221FFE4
+- expected_values:
     A7_PQ35_ACCEL_PED_1: -1.6
   response: 7E805621221FFF8

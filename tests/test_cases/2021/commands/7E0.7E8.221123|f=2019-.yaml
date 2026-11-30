@@ -10,5 +10,8 @@ test_cases:
     A7_AAT_7E0_2: 24
   response: 7E8056211230B9B
 - expected_values:
+    A7_AAT_7E0_2: 24.3
+  response: 7E8056211230B9E
+- expected_values:
     A7_AAT_7E0_2: 24.4
   response: 7E8056211230B9F

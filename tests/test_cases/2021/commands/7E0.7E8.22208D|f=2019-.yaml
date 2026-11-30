@@ -4,11 +4,14 @@ test_cases:
     A7_DPF_DIST_SINCE_REGEN: 11526.869
   response: 7E80762208D00AFE2D5
 - expected_values:
-    A7_DPF_DIST_SINCE_REGEN: 11531.755
-  response: 7E80762208D00AFF5EB
-- expected_values:
     A7_DPF_DIST_SINCE_REGEN: 11531.785
   response: 7E80762208D00AFF609
 - expected_values:
     A7_DPF_DIST_SINCE_REGEN: 11532.662
   response: 7E80762208D00AFF976
+- expected_values:
+    A7_DPF_DIST_SINCE_REGEN: 11538.126
+  response: 7E80762208D00B00ECE
+- expected_values:
+    A7_DPF_DIST_SINCE_REGEN: 11539.952
+  response: 7E80762208D00B015F0

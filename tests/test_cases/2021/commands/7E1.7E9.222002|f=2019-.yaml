@@ -4,29 +4,8 @@ test_cases:
     A7_ENG_TQ_7E1: 0
   response: '7E9056220020000'
 - expected_values:
-    A7_ENG_TQ_7E1: 8
-  response: '7E9056220020008'
+    A7_ENG_TQ_7E1: 236
+  response: 7E90562200200EC
 - expected_values:
-    A7_ENG_TQ_7E1: 22
-  response: '7E9056220020016'
-- expected_values:
-    A7_ENG_TQ_7E1: 36
-  response: '7E9056220020024'
-- expected_values:
-    A7_ENG_TQ_7E1: 60
-  response: 7E905622002003C
-- expected_values:
-    A7_ENG_TQ_7E1: 124
-  response: 7E905622002007C
-- expected_values:
-    A7_ENG_TQ_7E1: 3245
-  response: 7E9056220020CAD
-- expected_values:
-    A7_ENG_TQ_7E1: 3247
-  response: 7E9056220020CAF
-- expected_values:
-    A7_ENG_TQ_7E1: 3269
-  response: 7E9056220020CC5
-- expected_values:
-    A7_ENG_TQ_7E1: 3275
-  response: 7E9056220020CCB
+    A7_ENG_TQ_7E1: 3215
+  response: 7E9056220020C8F

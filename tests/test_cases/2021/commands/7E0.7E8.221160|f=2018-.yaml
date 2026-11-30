@@ -10,5 +10,5 @@ test_cases:
     A7_ODO_HD: 60654.599
   response: 7E807621160039D8407
 - expected_values:
-    A7_ODO_HD: 60657.682
-  response: 7E807621160039D9012
+    A7_ODO_HD: 60666.443
+  response: 7E807621160039DB24B

@@ -4,8 +4,8 @@ test_cases:
     A7_THROTTLE_REGULATOR: 0
   response: 7E8056216C50000
 - expected_values:
-    A7_THROTTLE_REGULATOR: 3.84375
-  response: 7E8056216C501EC
+    A7_THROTTLE_REGULATOR: 3.92969
+  response: 7E8056216C501F7
 - expected_values:
     A7_THROTTLE_REGULATOR: 76.79688
   response: 7E8056216C52666

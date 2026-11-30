@@ -4,5 +4,8 @@ test_cases:
     A7_FUEL_PMP_CMD_DUTY: 18.39747
   response: 7E8056211A42F19
 - expected_values:
+    A7_FUEL_PMP_CMD_DUTY: 19.93555
+  response: 7E8056211A43309
+- expected_values:
     A7_FUEL_PMP_CMD_DUTY: 26.16264
   response: 7E8056211A442FA

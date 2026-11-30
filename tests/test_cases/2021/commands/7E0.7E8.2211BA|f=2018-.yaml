@@ -4,11 +4,11 @@ test_cases:
     A7_OIL_LEVEL: 5.8788
   response: 7E8056211BA3969
 - expected_values:
-    A7_OIL_LEVEL: 6.128
-  response: 7E8056211BA3BD8
+    A7_OIL_LEVEL: 6.2492
+  response: 7E8056211BA3D07
 - expected_values:
-    A7_OIL_LEVEL: 6.9716
-  response: 7E8056211BA4415
+    A7_OIL_LEVEL: 7.0504
+  response: 7E8056211BA44DA
 - expected_values:
     A7_OIL_LEVEL: 7.5068
   response: 7E8056211BA494F

@@ -4,29 +4,11 @@ test_cases:
     A7_HIGH_FUEL_P_CMD: 9.868
   response: 7E8056211D74D18
 - expected_values:
-    A7_HIGH_FUEL_P_CMD: 13.328
-  response: 7E8056211D76820
-- expected_values:
-    A7_HIGH_FUEL_P_CMD: 13.88
-  response: 7E8056211D76C70
-- expected_values:
     A7_HIGH_FUEL_P_CMD: 17.54
   response: 7E8056211D78908
 - expected_values:
-    A7_HIGH_FUEL_P_CMD: 18.194
-  response: 7E8056211D78E24
-- expected_values:
-    A7_HIGH_FUEL_P_CMD: 18.758
-  response: 7E8056211D7928C
-- expected_values:
-    A7_HIGH_FUEL_P_CMD: 20.614
-  response: 7E8056211D7A10C
-- expected_values:
-    A7_HIGH_FUEL_P_CMD: 21.764
-  response: 7E8056211D7AA08
-- expected_values:
-    A7_HIGH_FUEL_P_CMD: 23.38
-  response: 7E8056211D7B6A8
+    A7_HIGH_FUEL_P_CMD: 22.106
+  response: 7E8056211D7ACB4
 - expected_values:
     A7_HIGH_FUEL_P_CMD: 25
   response: 7E8056211D7C350

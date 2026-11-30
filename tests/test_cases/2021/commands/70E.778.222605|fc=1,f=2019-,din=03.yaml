@@ -27,3 +27,6 @@ test_cases:
 - expected_values:
     A7_REFRIGERANT_P: 9.8
   response: '7780462260531'
+- expected_values:
+    A7_REFRIGERANT_P: 10.2
+  response: '7780462260533'

@@ -4,8 +4,8 @@ test_cases:
     A7_RPM_7E0: 595
   response: 7E8056216F304A6
 - expected_values:
-    A7_RPM_7E0: 1042
-  response: 7E8056216F30824
+    A7_RPM_7E0: 906.5
+  response: 7E8056216F30715
 - expected_values:
     A7_RPM_7E0: 2043.5
   response: 7E8056216F30FF7

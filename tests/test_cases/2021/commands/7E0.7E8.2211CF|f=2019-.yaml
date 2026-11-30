@@ -4,6 +4,9 @@ test_cases:
     A7_BRAKE_BOOSTER_P: 56.99146
   response: 7E8056211CF05B3
 - expected_values:
+    A7_BRAKE_BOOSTER_P: 57.96801
+  response: 7E8056211CF05CC
+- expected_values:
     A7_BRAKE_BOOSTER_P: 69.9991
   response: 7E8056211CF0700
 - expected_values:
