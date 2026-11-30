@@ -7,5 +7,5 @@ test_cases:
     A7_ECU_TEMP_K: 32.4
   response: 7E80562028D0BEF
 - expected_values:
-    A7_ECU_TEMP_K: 48.6
-  response: 7E80562028D0C91
+    A7_ECU_TEMP_K: 38
+  response: 7E80562028D0C27

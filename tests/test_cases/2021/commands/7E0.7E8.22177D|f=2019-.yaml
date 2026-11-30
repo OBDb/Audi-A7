@@ -4,8 +4,8 @@ test_cases:
     A7_OIL_P_ACT_7E0: 203.9
   response: 7E80562177D07F7
 - expected_values:
-    A7_OIL_P_ACT_7E0: 257.1
-  response: 7E80562177D0A0B
+    A7_OIL_P_ACT_7E0: 256.8
+  response: 7E80562177D0A08
 - expected_values:
     A7_OIL_P_ACT_7E0: 300.3
   response: 7E80562177D0BBB

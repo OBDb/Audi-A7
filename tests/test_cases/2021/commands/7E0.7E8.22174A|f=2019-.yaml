@@ -4,5 +4,8 @@ test_cases:
     A7_EXH_CAM_ADPT_BIAS: 2.50492
   response: 7E80562174A0072
 - expected_values:
+    A7_EXH_CAM_ADPT_BIAS: 2.5269
+  response: 7E80562174A0073
+- expected_values:
     A7_EXH_CAM_ADPT_BIAS: 2.54887
   response: 7E80562174A0074

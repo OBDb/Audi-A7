@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     A7_PQ35_INJ_1_RAIL_P_2: 0.0061
   response: 7E8056210D6007A
+- expected_values:
+    A7_PQ35_INJ_1_RAIL_P_2: 0.00615
+  response: 7E8056210D6007B

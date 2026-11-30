@@ -7,5 +7,8 @@ test_cases:
     A7_PQ35_CAMS_END: -717.8
   response: 7E805621341F1FB
 - expected_values:
+    A7_PQ35_CAMS_END: -610.2
+  response: 7E805621341F415
+- expected_values:
     A7_PQ35_CAMS_END: -43.6
   response: 7E805621341FF26

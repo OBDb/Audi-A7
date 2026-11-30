@@ -10,5 +10,11 @@ test_cases:
     A7_PQ35_ENG_TORQUE: 1.53125
   response: 7E80562155A0031
 - expected_values:
+    A7_PQ35_ENG_TORQUE: 1.59375
+  response: 7E80562155A0033
+- expected_values:
     A7_PQ35_ENG_TORQUE: 1.65625
   response: 7E80562155A0035
+- expected_values:
+    A7_PQ35_ENG_TORQUE: 1.6875
+  response: 7E80562155A0036

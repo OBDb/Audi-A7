@@ -4,26 +4,8 @@ test_cases:
     A7_FRICTION_TQ: 0
   response: '7E9056210650000'
 - expected_values:
-    A7_FRICTION_TQ: 436
-  response: 7E90562106501B4
-- expected_values:
-    A7_FRICTION_TQ: 567
-  response: '7E9056210650237'
-- expected_values:
-    A7_FRICTION_TQ: 774
-  response: '7E9056210650306'
-- expected_values:
-    A7_FRICTION_TQ: 1147
-  response: 7E905621065047B
-- expected_values:
-    A7_FRICTION_TQ: 1169
-  response: '7E9056210650491'
-- expected_values:
-    A7_FRICTION_TQ: 1336
-  response: '7E9056210650538'
-- expected_values:
-    A7_FRICTION_TQ: 1450
-  response: 7E90562106505AA
+    A7_FRICTION_TQ: 1239
+  response: 7E90562106504D7
 - expected_values:
     A7_FRICTION_TQ: 1546
   response: 7E905621065060A

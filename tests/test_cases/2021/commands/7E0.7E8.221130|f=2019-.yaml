@@ -7,11 +7,20 @@ test_cases:
     A7_COOLING_FAN_1: 23.04
   response: '7E8056211300900'
 - expected_values:
+    A7_COOLING_FAN_1: 24.21
+  response: '7E8056211300975'
+- expected_values:
     A7_COOLING_FAN_1: 24.6
   response: 7E805621130099C
 - expected_values:
+    A7_COOLING_FAN_1: 36.71
+  response: 7E8056211300E57
+- expected_values:
     A7_COOLING_FAN_1: 41.4
   response: 7E805621130102C
+- expected_values:
+    A7_COOLING_FAN_1: 47.26
+  response: '7E8056211301276'
 - expected_values:
     A7_COOLING_FAN_1: 52.34
   response: '7E8056211301472'

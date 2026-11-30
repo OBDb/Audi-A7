@@ -4,20 +4,11 @@ test_cases:
     A7_CLT_FAN_REQ_AC: 14.40426
   response: 7E805621018049C
 - expected_values:
-    A7_CLT_FAN_REQ_AC: 17.19966
-  response: '7E8056210180581'
-- expected_values:
     A7_CLT_FAN_REQ_AC: 18.79878
   response: '7E8056210180604'
 - expected_values:
-    A7_CLT_FAN_REQ_AC: 51.59899
-  response: '7E8056210181083'
-- expected_values:
     A7_CLT_FAN_REQ_AC: 57.60483
   response: 7E805621018126F
-- expected_values:
-    A7_CLT_FAN_REQ_AC: 57.99546
-  response: 7E805621018128F
 - expected_values:
     A7_CLT_FAN_REQ_AC: 58.80112
   response: 7E80562101812D1

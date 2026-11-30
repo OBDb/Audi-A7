@@ -7,24 +7,6 @@ test_cases:
     77A100B62123A000069
     77A21A6000067C4AAAA
 - expected_values:
-    A7_BZE_Q_ELAD: 2656.4
-    A7_BZE_Q_LAD: 2704.7
-  response: |-
-    77A100B62123A000069
-    77A21A7000067C4AAAA
-- expected_values:
-    A7_BZE_Q_ELAD: 2656.4
-    A7_BZE_Q_LAD: 2704.8
-  response: |-
-    77A100B62123A000069
-    77A21A8000067C4AAAA
-- expected_values:
-    A7_BZE_Q_ELAD: 2656.4
-    A7_BZE_Q_LAD: 2704.9
-  response: |-
-    77A100B62123A000069
-    77A21A9000067C4AAAA
-- expected_values:
     A7_BZE_Q_ELAD: 2657.1
     A7_BZE_Q_LAD: 2705.3
   response: |-
@@ -43,8 +25,8 @@ test_cases:
     77A100B62123A000069
     77A21B0000067CBAAAA
 - expected_values:
-    A7_BZE_Q_ELAD: 2657.1
-    A7_BZE_Q_LAD: 2705.7
+    A7_BZE_Q_ELAD: 2658.2
+    A7_BZE_Q_LAD: 2706.7
   response: |-
     77A100B62123A000069
-    77A21B1000067CBAAAA
+    77A21BB000067D6AAAA

@@ -15,3 +15,12 @@ test_cases:
 - expected_values:
     A7_OVERALL_ENERGY: 5320.35
   response: 77A06622A170013CB
+- expected_values:
+    A7_OVERALL_ENERGY: 5321.4
+  response: 77A06622A170013CC
+- expected_values:
+    A7_OVERALL_ENERGY: 5322.45
+  response: 77A06622A170013CD
+- expected_values:
+    A7_OVERALL_ENERGY: 5323.5
+  response: 77A06622A170013CE

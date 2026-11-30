@@ -11,6 +11,11 @@ test_cases:
     77D1009622B210ADA0A
     77D21E80AE000000000
 - expected_values:
+    A7_BREAK_P: 0.58152
+  response: |-
+    77D1009622B210B000B
+    77D21110B3700000000
+- expected_values:
     A7_BREAK_P: 11.96464
   response: |-
     77D1009622B210DE80D

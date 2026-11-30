@@ -1,8 +1,11 @@
 command_id: 7E0.7E8.221124|f=2019-
 test_cases:
 - expected_values:
-    A7_CAM_SPD: 303
-  response: 7E80562112404BC
+    A7_CAM_SPD: 297.75
+  response: 7E80562112404A7
+- expected_values:
+    A7_CAM_SPD: 381.5
+  response: 7E80562112405F6
 - expected_values:
     A7_CAM_SPD: 390.75
   response: 7E805621124061B

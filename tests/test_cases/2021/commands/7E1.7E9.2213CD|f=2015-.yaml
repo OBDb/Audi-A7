@@ -10,6 +10,9 @@ test_cases:
     A7_MQB_DL382_CLUTCH_2_ABSOLUTE_P: 4.6
   response: 7E9046213CD38
 - expected_values:
+    A7_MQB_DL382_CLUTCH_2_ABSOLUTE_P: 4.8
+  response: 7E9046213CD3A
+- expected_values:
     A7_MQB_DL382_CLUTCH_2_ABSOLUTE_P: 5.9
   response: 7E9046213CD45
 - expected_values:
@@ -21,3 +24,6 @@ test_cases:
 - expected_values:
     A7_MQB_DL382_CLUTCH_2_ABSOLUTE_P: 9.8
   response: 7E9046213CD6C
+- expected_values:
+    A7_MQB_DL382_CLUTCH_2_ABSOLUTE_P: 10.8
+  response: 7E9046213CD76

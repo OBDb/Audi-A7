@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A7_HEATER_CIRCULATION: 30.58
   response: 7E80562167F0BF2
+- expected_values:
+    A7_HEATER_CIRCULATION: 94.19
+  response: 7E80562167F24CB

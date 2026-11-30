@@ -4,6 +4,9 @@ test_cases:
     A7_SOLENOID_CURRENT: 0
   response: '779056218000000'
 - expected_values:
+    A7_SOLENOID_CURRENT: 0.01172
+  response: '779056218000006'
+- expected_values:
     A7_SOLENOID_CURRENT: 2.42773
   response: 7790562180004DB
 - expected_values:
@@ -12,6 +15,12 @@ test_cases:
 - expected_values:
     A7_SOLENOID_CURRENT: 2.46484
   response: 7790562180004EE
+- expected_values:
+    A7_SOLENOID_CURRENT: 2.47656
+  response: 7790562180004F4
+- expected_values:
+    A7_SOLENOID_CURRENT: 2.49023
+  response: 7790562180004FB
 - expected_values:
     A7_SOLENOID_CURRENT: 2.50195
   response: '779056218000501'

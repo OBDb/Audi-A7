@@ -16,6 +16,11 @@ test_cases:
     7791009625236000000
     7792100140400000000
 - expected_values:
+    A7_DRIVE_SHFT_SPD_SENS: 23
+  response: |-
+    7791009625236000000
+    779212E140200000000
+- expected_values:
     A7_DRIVE_SHFT_SPD_SENS: 34
   response: |-
     7791009625236000000
@@ -30,3 +35,13 @@ test_cases:
   response: |-
     7791009625236000001
     7792164140200000000
+- expected_values:
+    A7_DRIVE_SHFT_SPD_SENS: 1005
+  response: |-
+    7791009625236000007
+    77921DA140200000000
+- expected_values:
+    A7_DRIVE_SHFT_SPD_SENS: 2081
+  response: |-
+    7791009625236000010
+    7792142140200000000

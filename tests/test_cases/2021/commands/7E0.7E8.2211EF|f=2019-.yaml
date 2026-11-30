@@ -1,23 +1,8 @@
 command_id: 7E0.7E8.2211EF|f=2019-
 test_cases:
 - expected_values:
-    A7_P_BEFORE_THROTTLE: 1016.32775
-  response: 7E8056211EF65A2
-- expected_values:
-    A7_P_BEFORE_THROTTLE: 1017.89025
-  response: 7E8056211EF65CA
-- expected_values:
-    A7_P_BEFORE_THROTTLE: 1018.6715
-  response: 7E8056211EF65DE
-- expected_values:
-    A7_P_BEFORE_THROTTLE: 1021.7965
-  response: 7E8056211EF662E
-- expected_values:
-    A7_P_BEFORE_THROTTLE: 1023.359
-  response: 7E8056211EF6656
-- expected_values:
-    A7_P_BEFORE_THROTTLE: 1027.26525
-  response: 7E8056211EF66BA
+    A7_P_BEFORE_THROTTLE: 1011.09338
+  response: 7E8056211EF651C
 - expected_values:
     A7_P_BEFORE_THROTTLE: 1029.84337
   response: 7E8056211EF66FC

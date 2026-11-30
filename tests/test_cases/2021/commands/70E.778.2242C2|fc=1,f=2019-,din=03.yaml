@@ -4,27 +4,6 @@ test_cases:
     A7_RIGHT_REAR_FOOTWELL_T: 24.875
   response: 778076242C204AE03EA
 - expected_values:
-    A7_RIGHT_REAR_FOOTWELL_T: 25
-  response: 778076242C204B003E5
-- expected_values:
-    A7_RIGHT_REAR_FOOTWELL_T: 25.25
-  response: 778076242C204B403DE
-- expected_values:
-    A7_RIGHT_REAR_FOOTWELL_T: 25.3125
-  response: 778076242C204B503D9
-- expected_values:
-    A7_RIGHT_REAR_FOOTWELL_T: 25.625
-  response: 778076242C204BA03D0
-- expected_values:
-    A7_RIGHT_REAR_FOOTWELL_T: 25.875
-  response: 778076242C204BE03C7
-- expected_values:
-    A7_RIGHT_REAR_FOOTWELL_T: 25.9375
-  response: 778076242C204BF03C4
-- expected_values:
-    A7_RIGHT_REAR_FOOTWELL_T: 26.0625
-  response: 778076242C204C103BF
-- expected_values:
     A7_RIGHT_REAR_FOOTWELL_T: 26.1875
   response: 778076242C204C303BB
 - expected_values:

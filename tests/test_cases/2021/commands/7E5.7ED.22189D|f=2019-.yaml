@@ -12,3 +12,7 @@ test_cases:
     A7_HVBAT_INLET_T: 24
     A7_HVBAT_OUTLET_T: 24
   response: 7ED0562189D7C7C
+- expected_values:
+    A7_HVBAT_INLET_T: 25
+    A7_HVBAT_OUTLET_T: 25
+  response: 7ED0562189D7D7D

@@ -13,6 +13,9 @@ test_cases:
     A7_TQ_INCREASE_REQ_ESP: -21889
   response: 7E807621340FFFCA8F6
 - expected_values:
+    A7_TQ_INCREASE_REQ_ESP: -15269.8
+  response: 7E807621340FFFDAB86
+- expected_values:
     A7_TQ_INCREASE_REQ_ESP: -14581.7
   response: 7E807621340FFFDC667
 - expected_values:

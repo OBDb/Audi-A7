@@ -7,6 +7,9 @@ test_cases:
     A7_TOT_MASS_GASOLINE: 0.064
   response: '7E8056217130003'
 - expected_values:
+    A7_TOT_MASS_GASOLINE: 0.128
+  response: '7E8056217130006'
+- expected_values:
     A7_TOT_MASS_GASOLINE: 0.38399
   response: '7E8056217130012'
 - expected_values:

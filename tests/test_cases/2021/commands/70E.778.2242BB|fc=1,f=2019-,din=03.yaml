@@ -4,5 +4,8 @@ test_cases:
     A7_EVAPORATOR_T: 14.8125
   response: 778076242BB040D01B4
 - expected_values:
-    A7_EVAPORATOR_T: 23.25
-  response: 778076242BB0494012C
+    A7_EVAPORATOR_T: 23.875
+  response: 778076242BB049E0121
+- expected_values:
+    A7_EVAPORATOR_T: 24
+  response: 778076242BB04A00122

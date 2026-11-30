@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.221210|f=2019-
 test_cases:
 - expected_values:
-    A7_KNOCK_SENS_CYL_3: 0.01078
-  response: '7E80762121000003749'
+    A7_KNOCK_SENS_CYL_3: 0.00812
+  response: 7E807621210000029A5
 - expected_values:
     A7_KNOCK_SENS_CYL_3: 0.01306
   response: 7E807621210000042F5

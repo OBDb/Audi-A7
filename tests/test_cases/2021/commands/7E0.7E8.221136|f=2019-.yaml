@@ -1,29 +1,8 @@
 command_id: 7E0.7E8.221136|f=2019-
 test_cases:
 - expected_values:
-    A7_HEIGHT_CORR: 1.00353
-  response: 7E805621136403A
-- expected_values:
-    A7_HEIGHT_CORR: 1.00396
-  response: '7E8056211364041'
-- expected_values:
-    A7_HEIGHT_CORR: 1.00421
-  response: '7E8056211364045'
-- expected_values:
-    A7_HEIGHT_CORR: 1.00439
-  response: '7E8056211364048'
-- expected_values:
-    A7_HEIGHT_CORR: 1.00445
-  response: '7E8056211364049'
-- expected_values:
-    A7_HEIGHT_CORR: 1.00475
-  response: 7E805621136404E
-- expected_values:
-    A7_HEIGHT_CORR: 1.00482
-  response: 7E805621136404F
-- expected_values:
-    A7_HEIGHT_CORR: 1.00488
-  response: '7E8056211364050'
+    A7_HEIGHT_CORR: 1.00115
+  response: '7E8056211364013'
 - expected_values:
     A7_HEIGHT_CORR: 1.00494
   response: '7E8056211364051'

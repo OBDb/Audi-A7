@@ -8,6 +8,9 @@ test_cases:
   response: 7E80762100C00000F00
 - expected_values:
     A7_PQ35_FUEL_LVL_2: 655.35
+  response: 7E80762100CFFFFF754
+- expected_values:
+    A7_PQ35_FUEL_LVL_2: 655.35
   response: 7E80762100CFFFFF9FC
 - expected_values:
     A7_PQ35_FUEL_LVL_2: 655.35

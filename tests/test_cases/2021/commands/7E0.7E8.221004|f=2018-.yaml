@@ -7,5 +7,5 @@ test_cases:
     A7_AAT_V2: -1.26562
   response: 7E805621004FF5E
 - expected_values:
-    A7_AAT_V2: -0.07812
-  response: 7E805621004FFF6
+    A7_AAT_V2: -0.00781
+  response: 7E805621004FFFF

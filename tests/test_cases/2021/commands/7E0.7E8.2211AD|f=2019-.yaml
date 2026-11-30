@@ -4,8 +4,8 @@ test_cases:
     A7_MAF_CMD: 13.5
   response: 7E8056211AD0087
 - expected_values:
-    A7_MAF_CMD: 72.2
-  response: 7E8056211AD02D2
+    A7_MAF_CMD: 127.4
+  response: 7E8056211AD04FA
 - expected_values:
     A7_MAF_CMD: 129.2
   response: 7E8056211AD050C

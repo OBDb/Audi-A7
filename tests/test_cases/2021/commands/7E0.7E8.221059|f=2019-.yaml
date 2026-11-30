@@ -7,20 +7,5 @@ test_cases:
     A7_ACCEL_PEDAL_TQ_LIM: 25.5
   response: 7E80562105900FF
 - expected_values:
-    A7_ACCEL_PEDAL_TQ_LIM: 45.2
-  response: 7E80562105901C4
-- expected_values:
-    A7_ACCEL_PEDAL_TQ_LIM: 117.3
-  response: '7E8056210590495'
-- expected_values:
-    A7_ACCEL_PEDAL_TQ_LIM: 119.2
-  response: 7E80562105904A8
-- expected_values:
-    A7_ACCEL_PEDAL_TQ_LIM: 171.3
-  response: 7E80562105906B1
-- expected_values:
     A7_ACCEL_PEDAL_TQ_LIM: 183
   response: '7E8056210590726'
-- expected_values:
-    A7_ACCEL_PEDAL_TQ_LIM: 186.2
-  response: '7E8056210590746'

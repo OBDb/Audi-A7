@@ -4,23 +4,5 @@ test_cases:
     A7_ACCEL_PEDAL_POS: 14.90196
   response: 7E90462F44926
 - expected_values:
-    A7_ACCEL_PEDAL_POS: 15.29412
-  response: 7E90462F44927
-- expected_values:
-    A7_ACCEL_PEDAL_POS: 15.68627
-  response: 7E90462F44928
-- expected_values:
-    A7_ACCEL_PEDAL_POS: 18.03922
-  response: 7E90462F4492E
-- expected_values:
-    A7_ACCEL_PEDAL_POS: 18.82353
-  response: 7E90462F44930
-- expected_values:
-    A7_ACCEL_PEDAL_POS: 20
-  response: 7E90462F44933
-- expected_values:
-    A7_ACCEL_PEDAL_POS: 22.35294
-  response: 7E90462F44939
-- expected_values:
-    A7_ACCEL_PEDAL_POS: 24.70588
-  response: 7E90462F4493F
+    A7_ACCEL_PEDAL_POS: 45.09804
+  response: 7E90462F44973

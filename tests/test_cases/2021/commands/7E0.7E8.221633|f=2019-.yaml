@@ -4,8 +4,8 @@ test_cases:
     A7_LONGITUDINAL_ACCEL: 0.002
   response: '7E8056216330002'
 - expected_values:
-    A7_LONGITUDINAL_ACCEL: -0.392
-  response: 7E805621633FE78
+    A7_LONGITUDINAL_ACCEL: -0.517
+  response: 7E805621633FDFB
 - expected_values:
-    A7_LONGITUDINAL_ACCEL: -0.322
-  response: 7E805621633FEBE
+    A7_LONGITUDINAL_ACCEL: -0.107
+  response: 7E805621633FF95

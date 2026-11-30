@@ -4,11 +4,11 @@ test_cases:
     A7_MAP_RAW: 235.9375
   response: 7E8056211DC0BCC
 - expected_values:
-    A7_MAP_RAW: 243.75
-  response: 7E8056211DC0C30
+    A7_MAP_RAW: 640.46875
+  response: 7E8056211DC2006
 - expected_values:
-    A7_MAP_RAW: 457.42188
-  response: 7E8056211DC16DF
+    A7_MAP_RAW: 858.82812
+  response: 7E8056211DC2AF1
 - expected_values:
     A7_MAP_RAW: 1045.78125
   response: 7E8056211DC344A
