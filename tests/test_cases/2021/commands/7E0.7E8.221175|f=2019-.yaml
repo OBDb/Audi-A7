@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221175|f=2019-
+test_cases:
+- expected_values:
+    A7_INTEGRATED_MASS_AIR: 385.07148
+  response: 7E805621175043B
+- expected_values:
+    A7_INTEGRATED_MASS_AIR: 1538.50812
+  response: 7E80562117510E7
+- expected_values:
+    A7_INTEGRATED_MASS_AIR: 1921.09068
+  response: 7E805621175151B
+- expected_values:
+    A7_INTEGRATED_MASS_AIR: 5977.67472
+  response: 7E80562117541AC

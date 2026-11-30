@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22028D|f=2019-
+test_cases:
+- expected_values:
+    A7_ECU_TEMP_K: 29.6
+  response: 7E80562028D0BD3
+- expected_values:
+    A7_ECU_TEMP_K: 32.4
+  response: 7E80562028D0BEF
+- expected_values:
+    A7_ECU_TEMP_K: 48.6
+  response: 7E80562028D0C91

@@ -1,0 +1,29 @@
+command_id: 7E1.7E9.221004
+test_cases:
+- expected_values:
+    A7_TIRE_RL_SPD_V3: 0
+  response: '7E9056210040000'
+- expected_values:
+    A7_TIRE_RL_SPD_V3: 4
+  response: '7E9056210040028'
+- expected_values:
+    A7_TIRE_RL_SPD_V3: 9.2
+  response: 7E905621004005C
+- expected_values:
+    A7_TIRE_RL_SPD_V3: 10.7
+  response: 7E905621004006B
+- expected_values:
+    A7_TIRE_RL_SPD_V3: 13
+  response: '7E9056210040082'
+- expected_values:
+    A7_TIRE_RL_SPD_V3: 40.8
+  response: '7E9056210040198'
+- expected_values:
+    A7_TIRE_RL_SPD_V3: 53.7
+  response: '7E9056210040219'
+- expected_values:
+    A7_TIRE_RL_SPD_V3: 59.5
+  response: '7E9056210040253'
+- expected_values:
+    A7_TIRE_RL_SPD_V3: 66.5
+  response: '7E9056210040299'

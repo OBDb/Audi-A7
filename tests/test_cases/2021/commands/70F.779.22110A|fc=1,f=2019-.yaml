@@ -1,0 +1,26 @@
+command_id: 70F.779.22110A|fc=1,f=2019-
+test_cases:
+- expected_values:
+    A7_STAT_CC_ECU_T_ST: 8.0184
+    A7_STAT_CLU_TQ_SOLL_TQ: 131.25
+  response: |-
+    779100B62110A020200
+    7792100020D00000000
+- expected_values:
+    A7_STAT_CC_ECU_T_ST: -0.1092
+    A7_STAT_CLU_TQ_SOLL_TQ: 0
+  response: |-
+    779100B62110AFFF900
+    7792100000000020000
+- expected_values:
+    A7_STAT_CC_ECU_T_ST: -0.1092
+    A7_STAT_CLU_TQ_SOLL_TQ: 1
+  response: |-
+    779100B62110AFFF900
+    7792100000400200000
+- expected_values:
+    A7_STAT_CC_ECU_T_ST: -0.0156
+    A7_STAT_CLU_TQ_SOLL_TQ: 1
+  response: |-
+    779100B62110AFFFF00
+    7792100000400200000

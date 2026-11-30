@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22139C|f=2019-
+test_cases:
+- expected_values:
+    A7_EGT_LAMBDA_SENS_1: 320.6
+  response: 7E80562139C1731
+- expected_values:
+    A7_EGT_LAMBDA_SENS_1: 341
+  response: 7E80562139C17FD
+- expected_values:
+    A7_EGT_LAMBDA_SENS_1: 367.2
+  response: 7E80562139C1903
+- expected_values:
+    A7_EGT_LAMBDA_SENS_1: 570.3
+  response: 7E80562139C20F2

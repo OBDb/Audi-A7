@@ -1,0 +1,8 @@
+command_id: 70E.778.2242C3|fc=1,f=2019-,din=03
+test_cases:
+- expected_values:
+    A7_LEFT_SIDE_AIR_OUTLET_T: 24.75
+  response: 778076242C304AC03ED
+- expected_values:
+    A7_LEFT_SIDE_AIR_OUTLET_T: 29.5
+  response: 778076242C304F80348

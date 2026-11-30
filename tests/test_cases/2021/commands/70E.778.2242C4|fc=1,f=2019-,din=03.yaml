@@ -1,0 +1,8 @@
+command_id: 70E.778.2242C4|fc=1,f=2019-,din=03
+test_cases:
+- expected_values:
+    A7_RIGHT_SIDE_AIR_T: 24.3125
+  response: 778076242C404A503FE
+- expected_values:
+    A7_RIGHT_SIDE_AIR_T: 28.8125
+  response: 778076242C404ED0360

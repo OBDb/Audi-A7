@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.220302
+test_cases:
+- expected_values:
+    A7_DRIVE_TIME: 1193.75
+  response: 7E90562030212A7

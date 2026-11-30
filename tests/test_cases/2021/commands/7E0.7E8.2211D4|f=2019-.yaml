@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2211D4|f=2019-
+test_cases:
+- expected_values:
+    A7_TURBOCHARGER_INLET_P: 242.65625
+  response: 7E8056211D40C22
+- expected_values:
+    A7_TURBOCHARGER_INLET_P: 261.79688
+  response: 7E8056211D40D17
+- expected_values:
+    A7_TURBOCHARGER_INLET_P: 939.29688
+  response: 7E8056211D42EF7
+- expected_values:
+    A7_TURBOCHARGER_INLET_P: 993.125
+  response: 7E8056211D431A8

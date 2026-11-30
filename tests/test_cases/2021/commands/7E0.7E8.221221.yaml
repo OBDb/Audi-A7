@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.221221
+test_cases:
+- expected_values:
+    A7_PQ35_ACCEL_PED_1: 1.8
+  response: '7E8056212210009'
+- expected_values:
+    A7_PQ35_ACCEL_PED_1: -11.6
+  response: 7E805621221FFC6
+- expected_values:
+    A7_PQ35_ACCEL_PED_1: -10
+  response: 7E805621221FFCE
+- expected_values:
+    A7_PQ35_ACCEL_PED_1: -9.8
+  response: 7E805621221FFCF
+- expected_values:
+    A7_PQ35_ACCEL_PED_1: -9.2
+  response: 7E805621221FFD2
+- expected_values:
+    A7_PQ35_ACCEL_PED_1: -8.4
+  response: 7E805621221FFD6
+- expected_values:
+    A7_PQ35_ACCEL_PED_1: -1.6
+  response: 7E805621221FFF8

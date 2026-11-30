@@ -1,0 +1,11 @@
+command_id: 713.77D.222005|fc=1,f=2019-
+test_cases:
+- expected_values:
+    A7_P_BRAKE_SERVO_UNIT: -961.3125
+  response: 77D05622005C3EB
+- expected_values:
+    A7_P_BRAKE_SERVO_UNIT: -958.5
+  response: 77D05622005C418
+- expected_values:
+    A7_P_BRAKE_SERVO_UNIT: -850.75
+  response: 77D05622005CAD4

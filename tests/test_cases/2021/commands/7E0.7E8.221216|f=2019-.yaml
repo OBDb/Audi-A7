@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221216|f=2019-
+test_cases:
+- expected_values:
+    A7_REL_LOAD: 11.72015
+  response: 7E80562121601F4
+- expected_values:
+    A7_REL_LOAD: 12.23584
+  response: 7E805621216020A
+- expected_values:
+    A7_REL_LOAD: 119.38149
+  response: 7E80562121613E5

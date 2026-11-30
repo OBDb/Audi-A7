@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.22103B|f=2019-
+test_cases:
+- expected_values:
+    A7_TIME_SINCE_RESET: 0
+  response: 7E90462103B00

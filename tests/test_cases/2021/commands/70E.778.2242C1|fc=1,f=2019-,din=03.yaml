@@ -1,0 +1,32 @@
+command_id: 70E.778.2242C1|fc=1,f=2019-,din=03
+test_cases:
+- expected_values:
+    A7_LEFT_REAR_FOOTWELL_T: 24.4375
+  response: 778076242C104A703F8
+- expected_values:
+    A7_LEFT_REAR_FOOTWELL_T: 24.8125
+  response: 778076242C104AD03EC
+- expected_values:
+    A7_LEFT_REAR_FOOTWELL_T: 25.125
+  response: 778076242C104B203E1
+- expected_values:
+    A7_LEFT_REAR_FOOTWELL_T: 25.1875
+  response: 778076242C104B303DE
+- expected_values:
+    A7_LEFT_REAR_FOOTWELL_T: 25.375
+  response: 778076242C104B603D7
+- expected_values:
+    A7_LEFT_REAR_FOOTWELL_T: 25.5
+  response: 778076242C104B803D3
+- expected_values:
+    A7_LEFT_REAR_FOOTWELL_T: 25.5625
+  response: 778076242C104B903D1
+- expected_values:
+    A7_LEFT_REAR_FOOTWELL_T: 25.625
+  response: 778076242C104BA03CF
+- expected_values:
+    A7_LEFT_REAR_FOOTWELL_T: 25.625
+  response: 778076242C104BA03D0
+- expected_values:
+    A7_LEFT_REAR_FOOTWELL_T: 25.6875
+  response: 778076242C104BB03CC

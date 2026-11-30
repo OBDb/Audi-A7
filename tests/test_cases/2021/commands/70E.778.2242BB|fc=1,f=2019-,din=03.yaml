@@ -1,0 +1,8 @@
+command_id: 70E.778.2242BB|fc=1,f=2019-,din=03
+test_cases:
+- expected_values:
+    A7_EVAPORATOR_T: 14.8125
+  response: 778076242BB040D01B4
+- expected_values:
+    A7_EVAPORATOR_T: 23.25
+  response: 778076242BB0494012C

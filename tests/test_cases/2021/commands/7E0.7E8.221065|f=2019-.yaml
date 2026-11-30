@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221065|f=2019-
+test_cases:
+- expected_values:
+    A7_CYL_HEAD_T_ACT: 55.2
+  response: 7E8056210650CD3
+- expected_values:
+    A7_CYL_HEAD_T_ACT: 81.7
+  response: 7E8056210650DDC
+- expected_values:
+    A7_CYL_HEAD_T_ACT: 86.5
+  response: 7E8056210650E0C

@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2216C5|f=2019-
+test_cases:
+- expected_values:
+    A7_THROTTLE_REGULATOR: 0
+  response: 7E8056216C50000
+- expected_values:
+    A7_THROTTLE_REGULATOR: 3.84375
+  response: 7E8056216C501EC
+- expected_values:
+    A7_THROTTLE_REGULATOR: 76.79688
+  response: 7E8056216C52666

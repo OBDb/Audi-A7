@@ -1,0 +1,29 @@
+command_id: 70E.778.222605|fc=1,f=2019-,din=03
+test_cases:
+- expected_values:
+    A7_REFRIGERANT_P: 7.6
+  response: '7780462260526'
+- expected_values:
+    A7_REFRIGERANT_P: 8
+  response: '7780462260528'
+- expected_values:
+    A7_REFRIGERANT_P: 8.4
+  response: 778046226052A
+- expected_values:
+    A7_REFRIGERANT_P: 8.6
+  response: 778046226052B
+- expected_values:
+    A7_REFRIGERANT_P: 8.8
+  response: 778046226052C
+- expected_values:
+    A7_REFRIGERANT_P: 9
+  response: 778046226052D
+- expected_values:
+    A7_REFRIGERANT_P: 9.2
+  response: 778046226052E
+- expected_values:
+    A7_REFRIGERANT_P: 9.4
+  response: 778046226052F
+- expected_values:
+    A7_REFRIGERANT_P: 9.8
+  response: '7780462260531'

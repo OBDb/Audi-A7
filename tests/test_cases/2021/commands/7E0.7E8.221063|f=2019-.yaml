@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221063|f=2019-
+test_cases:
+- expected_values:
+    A7_ENG_OUTLET_ECT_CALC: 59.4
+  response: 7E8056210630CFD
+- expected_values:
+    A7_ENG_OUTLET_ECT_CALC: 88
+  response: 7E8056210630E1B

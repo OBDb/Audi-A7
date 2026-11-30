@@ -1,0 +1,26 @@
+command_id: 7E1.7E9.221022|f=2019-
+test_cases:
+- expected_values:
+    A7_TCM_TQ_LOSSES: 120
+  response: '7E9056210220078'
+- expected_values:
+    A7_TCM_TQ_LOSSES: 121
+  response: '7E9056210220079'
+- expected_values:
+    A7_TCM_TQ_LOSSES: 126
+  response: 7E905621022007E
+- expected_values:
+    A7_TCM_TQ_LOSSES: 127
+  response: 7E905621022007F
+- expected_values:
+    A7_TCM_TQ_LOSSES: 128
+  response: '7E9056210220080'
+- expected_values:
+    A7_TCM_TQ_LOSSES: 129
+  response: '7E9056210220081'
+- expected_values:
+    A7_TCM_TQ_LOSSES: 133
+  response: '7E9056210220085'
+- expected_values:
+    A7_TCM_TQ_LOSSES: 153
+  response: '7E9056210220099'

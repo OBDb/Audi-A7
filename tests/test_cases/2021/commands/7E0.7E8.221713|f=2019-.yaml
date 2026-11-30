@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.221713|f=2019-
+test_cases:
+- expected_values:
+    A7_TOT_MASS_GASOLINE: 0
+  response: '7E8056217130000'
+- expected_values:
+    A7_TOT_MASS_GASOLINE: 0.064
+  response: '7E8056217130003'
+- expected_values:
+    A7_TOT_MASS_GASOLINE: 0.38399
+  response: '7E8056217130012'
+- expected_values:
+    A7_TOT_MASS_GASOLINE: 0.70399
+  response: '7E8056217130021'
+- expected_values:
+    A7_TOT_MASS_GASOLINE: 0.76799
+  response: '7E8056217130024'
+- expected_values:
+    A7_TOT_MASS_GASOLINE: 0.98132
+  response: 7E805621713002E
+- expected_values:
+    A7_TOT_MASS_GASOLINE: 1.15198
+  response: '7E8056217130036'
+- expected_values:
+    A7_TOT_MASS_GASOLINE: 1.17332
+  response: '7E8056217130037'

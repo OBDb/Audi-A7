@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.220301|f=2019-
+test_cases:
+- expected_values:
+    A7_CTRL_MODULE_T: 27
+  response: '7E90462030143'
+- expected_values:
+    A7_CTRL_MODULE_T: 61
+  response: '7E90462030165'

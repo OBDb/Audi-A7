@@ -1,0 +1,17 @@
+command_id: 70E.778.2242BC|fc=1,f=2019-,din=03
+test_cases:
+- expected_values:
+    A7_LEFT_FOOTWELL_AIR_T: 26.0625
+  response: 778076242BC04C103CA
+- expected_values:
+    A7_LEFT_FOOTWELL_AIR_T: 29.75
+  response: 778076242BC04FC034D
+- expected_values:
+    A7_LEFT_FOOTWELL_AIR_T: 30.6875
+  response: 778076242BC050B0317
+- expected_values:
+    A7_LEFT_FOOTWELL_AIR_T: 31
+  response: 778076242BC0510030F
+- expected_values:
+    A7_LEFT_FOOTWELL_AIR_T: 32
+  response: 778076242BC052002FD

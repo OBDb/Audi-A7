@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.22102B|f=2019-
+test_cases:
+- expected_values:
+    A7_ACCEL_PEDAL_SENS_2_V: 374.6
+  response: 7E80562102B0751
+- expected_values:
+    A7_ACCEL_PEDAL_SENS_2_V: 642
+  response: 7E80562102B0C8A
+- expected_values:
+    A7_ACCEL_PEDAL_SENS_2_V: 659
+  response: 7E80562102B0CDF
+- expected_values:
+    A7_ACCEL_PEDAL_SENS_2_V: 723.8
+  response: 7E80562102B0E23
+- expected_values:
+    A7_ACCEL_PEDAL_SENS_2_V: 771.4
+  response: 7E80562102B0F11
+- expected_values:
+    A7_ACCEL_PEDAL_SENS_2_V: 810.4
+  response: 7E80562102B0FD4
+- expected_values:
+    A7_ACCEL_PEDAL_SENS_2_V: 1036.2
+  response: 7E80562102B143D

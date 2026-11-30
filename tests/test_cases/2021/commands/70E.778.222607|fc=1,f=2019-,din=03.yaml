@@ -1,0 +1,26 @@
+command_id: 70E.778.222607|fc=1,f=2019-,din=03
+test_cases:
+- expected_values:
+    A7_CLT_FAN_ACTIVATION_SPEC: 17
+  response: 7780562260700AA
+- expected_values:
+    A7_CLT_FAN_ACTIVATION_SPEC: 17.5
+  response: 7780562260700AF
+- expected_values:
+    A7_CLT_FAN_ACTIVATION_SPEC: 19.7
+  response: 7780562260700C5
+- expected_values:
+    A7_CLT_FAN_ACTIVATION_SPEC: 44.1
+  response: 7780562260701B9
+- expected_values:
+    A7_CLT_FAN_ACTIVATION_SPEC: 52.1
+  response: '778056226070209'
+- expected_values:
+    A7_CLT_FAN_ACTIVATION_SPEC: 57.6
+  response: '778056226070240'
+- expected_values:
+    A7_CLT_FAN_ACTIVATION_SPEC: 58
+  response: '778056226070244'
+- expected_values:
+    A7_CLT_FAN_ACTIVATION_SPEC: 59
+  response: 77805622607024E

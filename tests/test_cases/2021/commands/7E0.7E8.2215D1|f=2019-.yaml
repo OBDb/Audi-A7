@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.2215D1|f=2019-
+test_cases:
+- expected_values:
+    A7_LATERAL_ACCEL_RAW: 0.03
+  response: 7E8056215D10003
+- expected_values:
+    A7_LATERAL_ACCEL_RAW: 0.23
+  response: 7E8056215D10017
+- expected_values:
+    A7_LATERAL_ACCEL_RAW: -0.23
+  response: 7E8056215D1FFE9
+- expected_values:
+    A7_LATERAL_ACCEL_RAW: -0.14
+  response: 7E8056215D1FFF2
+- expected_values:
+    A7_LATERAL_ACCEL_RAW: -0.07
+  response: 7E8056215D1FFF9
+- expected_values:
+    A7_LATERAL_ACCEL_RAW: -0.05
+  response: 7E8056215D1FFFB
+- expected_values:
+    A7_LATERAL_ACCEL_RAW: -0.04
+  response: 7E8056215D1FFFC
+- expected_values:
+    A7_LATERAL_ACCEL_RAW: -0.03
+  response: 7E8056215D1FFFD
+- expected_values:
+    A7_LATERAL_ACCEL_RAW: -0.02
+  response: 7E8056215D1FFFE

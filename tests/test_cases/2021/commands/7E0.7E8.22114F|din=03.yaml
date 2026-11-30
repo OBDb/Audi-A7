@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22114F|din=03
+test_cases:
+- expected_values:
+    A7_PQ35_SOOT_MASS_CALC: 20.11
+  response: 7E80562114F07DB
+- expected_values:
+    A7_PQ35_SOOT_MASS_CALC: 20.12
+  response: 7E80562114F07DC
+- expected_values:
+    A7_PQ35_SOOT_MASS_CALC: 20.13
+  response: 7E80562114F07DD
+- expected_values:
+    A7_PQ35_SOOT_MASS_CALC: 20.14
+  response: 7E80562114F07DE

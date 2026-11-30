@@ -1,0 +1,20 @@
+command_id: 7E1.7E9.2210FA
+test_cases:
+- expected_values:
+    A7_PQ35_DL382_CLUTCH_2_ACTUAL_P_RAW_VALUE: 1
+  response: 7E9046210FA14
+- expected_values:
+    A7_PQ35_DL382_CLUTCH_2_ACTUAL_P_RAW_VALUE: 3
+  response: 7E9046210FA28
+- expected_values:
+    A7_PQ35_DL382_CLUTCH_2_ACTUAL_P_RAW_VALUE: 4.5
+  response: 7E9046210FA37
+- expected_values:
+    A7_PQ35_DL382_CLUTCH_2_ACTUAL_P_RAW_VALUE: 4.7
+  response: 7E9046210FA39
+- expected_values:
+    A7_PQ35_DL382_CLUTCH_2_ACTUAL_P_RAW_VALUE: 5.5
+  response: 7E9046210FA41
+- expected_values:
+    A7_PQ35_DL382_CLUTCH_2_ACTUAL_P_RAW_VALUE: 6.9
+  response: 7E9046210FA4F

@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22159F|f=2019-
+test_cases:
+- expected_values:
+    A7_HIGH_FUEL_P_ACT: 10.194
+  response: 7E80562159F4FA4
+- expected_values:
+    A7_HIGH_FUEL_P_ACT: 19.592
+  response: 7E80562159F9910
+- expected_values:
+    A7_HIGH_FUEL_P_ACT: 23.922
+  response: 7E80562159FBAE4
+- expected_values:
+    A7_HIGH_FUEL_P_ACT: 25.112
+  response: 7E80562159FC430

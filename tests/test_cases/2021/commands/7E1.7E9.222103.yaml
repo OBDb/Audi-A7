@@ -1,0 +1,26 @@
+command_id: 7E1.7E9.222103
+test_cases:
+- expected_values:
+    A7_MQB_TCM_TRANSMISSION_OUTPUT_SPD: 0
+  response: '7E9056221030000'
+- expected_values:
+    A7_MQB_TCM_TRANSMISSION_OUTPUT_SPD: 20
+  response: '7E9056221030050'
+- expected_values:
+    A7_MQB_TCM_TRANSMISSION_OUTPUT_SPD: 90
+  response: '7E9056221030168'
+- expected_values:
+    A7_MQB_TCM_TRANSMISSION_OUTPUT_SPD: 153
+  response: '7E9056221030264'
+- expected_values:
+    A7_MQB_TCM_TRANSMISSION_OUTPUT_SPD: 338
+  response: '7E9056221030548'
+- expected_values:
+    A7_MQB_TCM_TRANSMISSION_OUTPUT_SPD: 422
+  response: '7E9056221030698'
+- expected_values:
+    A7_MQB_TCM_TRANSMISSION_OUTPUT_SPD: 462
+  response: '7E9056221030738'
+- expected_values:
+    A7_MQB_TCM_TRANSMISSION_OUTPUT_SPD: 509
+  response: 7E90562210307F4
