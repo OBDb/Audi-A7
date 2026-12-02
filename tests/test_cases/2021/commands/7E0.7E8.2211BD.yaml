@@ -1,14 +1,14 @@
 command_id: 7E0.7E8.2211BD
 test_cases:
 - expected_values:
-    A7_OIL_LEVEL_WARN: 1.2244
+    A7_EOT_ECM: 33
   response: 7E8056211BD0BF5
 - expected_values:
-    A7_OIL_LEVEL_WARN: 1.2328
+    A7_EOT_ECM: 35.1
   response: 7E8056211BD0C0A
 - expected_values:
-    A7_OIL_LEVEL_WARN: 1.3296
+    A7_EOT_ECM: 59.3
   response: 7E8056211BD0CFC
 - expected_values:
-    A7_OIL_LEVEL_WARN: 1.3412
+    A7_EOT_ECM: 62.2
   response: 7E8056211BD0D19
