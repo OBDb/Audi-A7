@@ -1,10 +1,10 @@
 command_id: 710.77A.222AB6|fc=1
 test_cases:
 - expected_values:
-    A7_RANGE_V2: 30
+    A7_RANGE_V2: 25
   response: |-
-    77A100A622AB6001E00
-    77A211E07FD01AAAAAA
+    77A100A622AB6001900
+    77A211907FD01AAAAAA
 - expected_values:
     A7_RANGE_V2: 65
   response: |-
