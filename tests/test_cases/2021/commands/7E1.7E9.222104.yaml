@@ -4,5 +4,5 @@ test_cases:
     A7_ATF_T: 39
   response: 7E9046221044F
 - expected_values:
-    A7_ATF_T: 115
-  response: 7E9046221049B
+    A7_ATF_T: 127
+  response: 7E904622104A7
