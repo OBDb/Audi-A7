@@ -11,10 +11,10 @@ test_cases:
     77A100A622AB6000F00
     77A210F07FD01AAAAAA
 - expected_values:
-    A7_RANGE_V2: 310
+    A7_RANGE_V2: 285
   response: |-
-    77A100A622AB6013601
-    77A213607FD01AAAAAA
+    77A100A622AB6011D01
+    77A211D07FD01AAAAAA
 - expected_values:
     A7_RANGE_V2: 320
   response: |-
