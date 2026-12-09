@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.22110A
+test_cases:
+- expected_values:
+    A7_MASS_FLOW_THROUGH: 0
+  response: 7E80562110A0000
+- expected_values:
+    A7_MASS_FLOW_THROUGH: 6535.7
+  response: 7E80562110AFF4D
+- expected_values:
+    A7_MASS_FLOW_THROUGH: 6536.4
+  response: 7E80562110AFF54
+- expected_values:
+    A7_MASS_FLOW_THROUGH: 6537.8
+  response: 7E80562110AFF62
+- expected_values:
+    A7_MASS_FLOW_THROUGH: 6543.6
+  response: 7E80562110AFF9C
+- expected_values:
+    A7_MASS_FLOW_THROUGH: 6551.3
+  response: 7E80562110AFFE9
+- expected_values:
+    A7_MASS_FLOW_THROUGH: 6551.7
+  response: 7E80562110AFFED

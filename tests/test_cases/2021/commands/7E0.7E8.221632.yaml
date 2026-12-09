@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.221632
+test_cases:
+- expected_values:
+    A7_EOT_MEAS: 59.7
+  response: 7E8056216320D00
+- expected_values:
+    A7_EOT_MEAS: 64.6
+  response: 7E8056216320D31
+- expected_values:
+    A7_EOT_MEAS: 69.5
+  response: 7E8056216320D62
+- expected_values:
+    A7_EOT_MEAS: 71.2
+  response: 7E8056216320D73
+- expected_values:
+    A7_EOT_MEAS: 72.3
+  response: 7E8056216320D7E
+- expected_values:
+    A7_EOT_MEAS: 74.1
+  response: 7E8056216320D90
+- expected_values:
+    A7_EOT_MEAS: 75.7
+  response: 7E8056216320DA0
+- expected_values:
+    A7_EOT_MEAS: 76.7
+  response: 7E8056216320DAA
+- expected_values:
+    A7_EOT_MEAS: 77.4
+  response: 7E8056216320DB1
+- expected_values:
+    A7_EOT_MEAS: 79.6
+  response: 7E8056216320DC7
